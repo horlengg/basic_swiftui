@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		10DFFB372E76C73D0023C8AC /* SwiftUINavigationTransitions in Frameworks */ = {isa = PBXBuildFile; productRef = 10DFFB362E76C73D0023C8AC /* SwiftUINavigationTransitions */; };
+		10DFFB392E76C73D0023C8AC /* UIKitNavigationTransitions in Frameworks */ = {isa = PBXBuildFile; productRef = 10DFFB382E76C73D0023C8AC /* UIKitNavigationTransitions */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		10A6481F2E6D1308000CB6DA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				10DFFB392E76C73D0023C8AC /* UIKitNavigationTransitions in Frameworks */,
+				10DFFB372E76C73D0023C8AC /* SwiftUINavigationTransitions in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = LearnSwiftUI;
 			packageProductDependencies = (
+				10DFFB362E76C73D0023C8AC /* SwiftUINavigationTransitions */,
+				10DFFB382E76C73D0023C8AC /* UIKitNavigationTransitions */,
 			);
 			productName = LearnSwiftUI;
 			productReference = 10A648112E6D1306000CB6DA /* LearnSwiftUI.app */;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = 10A648082E6D1306000CB6DA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				10DFFB352E76C73D0023C8AC /* XCRemoteSwiftPackageReference "swiftui-navigation-transitions" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 10A648122E6D1306000CB6DA /* Products */;
 			projectDirPath = "";
@@ -558,6 +570,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		10DFFB352E76C73D0023C8AC /* XCRemoteSwiftPackageReference "swiftui-navigation-transitions" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/davdroman/swiftui-navigation-transitions.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.15.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		10DFFB362E76C73D0023C8AC /* SwiftUINavigationTransitions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 10DFFB352E76C73D0023C8AC /* XCRemoteSwiftPackageReference "swiftui-navigation-transitions" */;
+			productName = SwiftUINavigationTransitions;
+		};
+		10DFFB382E76C73D0023C8AC /* UIKitNavigationTransitions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 10DFFB352E76C73D0023C8AC /* XCRemoteSwiftPackageReference "swiftui-navigation-transitions" */;
+			productName = UIKitNavigationTransitions;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 10A648092E6D1306000CB6DA /* Project object */;
 }
